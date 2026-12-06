@@ -1,0 +1,19 @@
+# Python bytecode & caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+dist/
+build/
+
+# Local SQLite database generated at runtime
+data/*.db
+data/*.sqlite*
+
+# Virtual environments & IDE files
+.venv/
+venv/
+.env
+.vscode/
+.idea/
